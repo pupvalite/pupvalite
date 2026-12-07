@@ -1,8 +1,17 @@
-  <img src="https://i.pinimg.com/1200x/3f/41/9f/3f419f839db80f90a3c81e6096e79e63.jpg" width="100%" />
-</p>
 <p align="center">
-  <img src="https://i.pinimg.com/736x/fe/53/0b/fe530b8eeb81bb8fa20e4a2fdd1a75c7.jpg" width="400" />
+  <img src="https://i.pinimg.com/1200x/3f/41/9f/3f419f839db80f90a3c81e6096e79e63.jpg"100%" />
+  <br><br>
+
+  <img src="https://files.catbox.moe/c9lzu9.png" width="160" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://files.catbox.moe/n2pv5v.png" width="160" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://files.catbox.moe/yl6rt3.png" width="160" />
+  <br><br>
+
+  <img src="https://static.wikia.nocookie.net/dandys-world-robloxhorror/images/6/65/Wait_for_me%21_Astro_Sticker.gif/revision/latest/scale-to-width-down/1000?cb=20261121032900" width="400" />
   <br>
+
   <img src="https://i.pinimg.com/1200x/db/62/44/db62442d659993e10e74f75fbd852527.jpg" width="100%" />
 </p>
 
