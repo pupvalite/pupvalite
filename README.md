@@ -2,11 +2,11 @@
   <img src="https://i.pinimg.com/1200x/3f/41/9f/3f419f839db80f90a3c81e6096e79e63.jpg"100%" />
   <br><br>
 
-  <img src="https://files.catbox.moe/c9lzu9.png" width="160" />
+  <img src="https://files.catbox.moe/h5ozbw.png" width="160" />
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://files.catbox.moe/n2pv5v.png" width="160" />
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://files.catbox.moe/yl6rt3.png" width="160" />
+  <img src="https://files.catbox.moe/wrbk48.png" width="160" />
   <br><br>
 
   <img src="https://static.wikia.nocookie.net/dandys-world-robloxhorror/images/6/65/Wait_for_me%21_Astro_Sticker.gif/revision/latest/scale-to-width-down/1000?cb=20261121032900" width="400" />
