@@ -12,6 +12,13 @@
   <img src="https://static.wikia.nocookie.net/dandys-world-robloxhorror/images/6/65/Wait_for_me%21_Astro_Sticker.gif/revision/latest/scale-to-width-down/1000?cb=20261121032900" width="400" />
   <br>
 
+  <img src="https://files.catbox.moe/3gdckb.png" width="160" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://files.catbox.moe/vvo2f7.png" width="160" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://files.catbox.moe/rd61s0.png" width="160" />
+  <br><br>
   <img src="https://i.pinimg.com/1200x/db/62/44/db62442d659993e10e74f75fbd852527.jpg" width="100%" />
 </p>
 
+ 
