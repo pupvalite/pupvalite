@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://i.pinimg.com/1200x/3f/41/9f/3f419f839db80f90a3c81e6096e79e63.jpg"100%" />
+  <img src="https://files.catbox.moe/3bcea6.png"100%" />
   <br><br>
 
   <img src="https://files.catbox.moe/h5ozbw.png" width="160" />
@@ -26,7 +26,7 @@
     <img src="https://files.catbox.moe/6yv5cy.png" alt="Award 2" width="312">
   </details>
 </div>
-  <img src="https://i.pinimg.com/1200x/db/62/44/db62442d659993e10e74f75fbd852527.jpg" width="100%" />
+  <img src="https://files.catbox.moe/2f4kj5.png" width="100%" />
 </p>
-
  
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=1&pause=1000&color=9EEFF7&width=435&lines=credits+to+%40anitalenia+for+dividers)](https://git.io/typing-svg)
