@@ -22,6 +22,7 @@
   <details>
     <summary>Awards ♡</summary>
     <br>
+<img src="https://files.catbox.moe/zo8uqi.png" alt="Award 2" width="332">
     <img src="https://files.catbox.moe/826rx9.png" alt="Award 1" width="312">
     <img src="https://files.catbox.moe/6yv5cy.png" alt="Award 2" width="312">
   </details>
