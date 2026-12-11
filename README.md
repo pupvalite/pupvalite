@@ -16,7 +16,8 @@
 
 <div align="center">
   <details>
-    <summary>Awards ♡</summary>
+    <summary><img width="33" height="33" alt="image" src="https://github.com/user-attachments/assets/e1c3ac09-605d-4520-be22-626dbd196b88" />
+</summary>
     <br>
 <img src="https://files.catbox.moe/zo8uqi.png" alt="Award 2" width="332">
     <img src="https://files.catbox.moe/5feba2.png" alt="" width="312">
@@ -25,5 +26,7 @@
 </div>
 <img src="https://files.catbox.moe/ino2v4.png" width="100%" />
 </p>
+
+ 
 
 
