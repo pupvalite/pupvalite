@@ -1,25 +1,19 @@
 <p align="center">
-  <img src="https://files.catbox.moe/8oqkt4.webp"100%" />
-  <br><br>
-<img src="https://files.catbox.moe/uotvaf.webp"120%" />
+<img src="https://files.catbox.moe/3h0159.png" width="100%" />
   <br><br>
 
-  <img src="https://files.catbox.moe/a2nabg.png" width="160" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://files.catbox.moe/83zheh.png" width="160" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://files.catbox.moe/aekpyh.png" width="160" />
-  <br><br>
 
-  <img src="https://files.catbox.moe/05vspq.jpg" width="400" />
-  <br>
 
-  <img src="https://files.catbox.moe/kpgga5.png" width="160" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://files.catbox.moe/th1pbp.webp" width="160" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://files.catbox.moe/2fzga1.png" width="160" />
-  <br><br>
+  <img width="750" height="348" alt="giphy" src="https://github.com/user-attachments/assets/2f0f357b-fc1e-49a2-b8d5-3e10455efdb4" />
+
+
+ 
+
+
+
+
+
+
 <div align="center">
   <details>
     <summary>Awards ♡</summary>
@@ -29,10 +23,7 @@
     <img src="https://files.catbox.moe/6yv5cy.png" alt="Award 2" width="312">
   </details>
 </div>
-  <img src="https://files.catbox.moe/f3g6ud.webp" width="100%" />
+<img src="https://files.catbox.moe/ino2v4.png" width="100%" />
 </p>
-</div>
-  <img src="https://files.catbox.moe/8oqkt4.webp" width="100%" />
-</p>
- 
+
 
