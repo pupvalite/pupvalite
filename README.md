@@ -2,9 +2,7 @@
 <img src="https://files.catbox.moe/3h0159.png" width="100%" />
   <br><br>
 
-
-
-<img width="380" height="284" alt="Twisted_Astro_Confits_Twisted_Brightney" src="https://github.com/user-attachments/assets/aae48be5-3593-47f9-a6a1-cc25fe0ccd17" />
+<img width="335" height="251" alt="giphy" src="https://github.com/user-attachments/assets/6f5162e1-0f29-4c38-b252-cbc312211604" />
 
 
 
@@ -29,5 +27,7 @@
 </p>
 
  
+
+
 
 
