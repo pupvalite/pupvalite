@@ -4,7 +4,8 @@
 
 
 
-  <img width="750" height="348" alt="giphy" src="https://github.com/user-attachments/assets/2f0f357b-fc1e-49a2-b8d5-3e10455efdb4" />
+<img width="380" height="284" alt="Twisted_Astro_Confits_Twisted_Brightney" src="https://github.com/user-attachments/assets/aae48be5-3593-47f9-a6a1-cc25fe0ccd17" />
+
 
 
  
