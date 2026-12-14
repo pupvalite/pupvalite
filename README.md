@@ -20,6 +20,7 @@
     <br>
 <img src="https://files.catbox.moe/zo8uqi.png" alt="Award 2" width="332">
     <img src="https://files.catbox.moe/5feba2.png" alt="" width="312">
+    <img src="https://files.catbox.moe/isi30u.webp" alt="Award 2" width="312">
     <img src="https://files.catbox.moe/6yv5cy.png" alt="Award 2" width="312">
   </details>
 </div>
