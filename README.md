@@ -2,7 +2,7 @@
 <img src="https://files.catbox.moe/3h0159.png" width="100%" />
   <br><br>
 
-<img width="390" height="390" alt="Astro_TOTW_Art" src="https://github.com/user-attachments/assets/27e576ad-037e-4a9b-82ed-bd6f6aa59f13" />
+<img width="390" height="390" alt="Astro_TOTW_Art" src="https://files.catbox.moe/rgz8dy.webp" />
 
 
 
@@ -19,7 +19,7 @@
 
 <div align="center">
   <details>
-    <summary><img width="40" height="40" alt="image" src="https://files.catbox.moe/o0yird.jpg" />
+    <summary><img width="40" height="40" alt="image" src="https://files.catbox.moe/jl9od2.webp" />
 </summary>
     <br>
 <img src="https://files.catbox.moe/zo8uqi.png" alt="Award 2" width="332">
