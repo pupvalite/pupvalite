@@ -2,8 +2,8 @@
 <img src="https://files.catbox.moe/3h0159.png" width="100%" />
   <br><br>
 
+<img width="390" height="390" alt="Astro_TOTW_Art" src="https://github.com/user-attachments/assets/27e576ad-037e-4a9b-82ed-bd6f6aa59f13" />
 
-  <img width="390" height="390" alt="3e05dc8954ee8cceb838d59395c7eeea" src="https://github.com/user-attachments/assets/3a20b211-7d04-4315-a65f-fd78030140b4" />
 
 
 
