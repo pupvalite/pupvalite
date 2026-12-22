@@ -27,6 +27,7 @@
     <img src="https://files.catbox.moe/isi30u.webp" alt="Award 2" width="312">
     <img src="https://files.catbox.moe/6yv5cy.png" alt="Award 2" width="312">
  <img src="https://files.catbox.moe/vpmaa2.png" alt="Award 2" width="312">
+ <img src="https://files.catbox.moe/f241re.png" alt="Award 2" width="312">
   </details>
 </div>
 <img src="https://files.catbox.moe/ino2v4.png" width="100%" />
